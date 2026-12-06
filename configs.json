@@ -3,118 +3,34 @@
   "brand": "Moxie VPN",
   "server": "Singapore AWS Premium Server",
   "packages": [
-    {
-      "id": "mobitel-zoom",
-      "name": "Mobitel Zoom",
-      "emoji": "🚀",
-      "tag": "VMess • Zoom",
-      "description": "Tap COPY CONFIG to copy this profile",
-      "config": "vmess://ew0KICAiYWRkIjogIjI2MDY6NDcwMDozMDM4Ojo2ODE1OmViMzgiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAiaG9zdCI6ICJtb3hpZXZwbi5kcGRucy5vcmciLA0KICAiaWQiOiAiYmM4YzZiYjgtZWRlNy00NzU0LTgyZjgtN2JkMWMwMmViNGIyIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJwYXRoIjogIi8iLA0KICAicG9ydCI6ICI4NDQzIiwNCiAgInBzIjogIvCfkpptb2JpdGVsLVpvb20iLA0KICAidGxzIjogInRscyIsDQogICJzbmkiOiAibW94aWV2cG4uZHBkbnMub3JnIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJ2IjogIjIiLA0KICAiZnAiOiAiY2hyb21lIg0KfQ=="
-    },
-    {
-      "id": "dialog-zoom-special",
-      "name": "Dialog Zoom Special (zero speed dropping)",
-      "config": "{\"dns\":{\"hosts\":{\"domain:googleapis.cn\":\"googleapis.com\",\"dns.alidns.com\":[\"223.5.5.5\",\"223.6.6.6\"],\"one.one.one.one\":[\"1.1.1.1\",\"1.0.0.1\"],\"dns.google\":[\"8.8.8.8\",\"8.8.4.4\"]},\"servers\":[\"1.1.1.1\",\"8.8.8.8\"],\"tag\":\"dns-module\"},\"inbounds\":[{\"listen\":\"127.0.0.1\",\"port\":10808,\"protocol\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true,\"userLevel\":8},\"sniffing\":{\"enabled\":true,\"destOverride\":[\"http\",\"tls\",\"quic\"],\"routeOnly\":true},\"tag\":\"socks-in\"}],\"log\":{\"loglevel\":\"warning\"},\"policy\":{\"levels\":{\"8\":{\"handshake\":4,\"connIdle\":300,\"uplinkOnly\":1,\"downlinkOnly\":1,\"bufferSize\":1024}}},\"outbounds\":[{\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"moxievpn.dpdns.org\",\"port\":10700,\"users\":[{\"id\":\"86b8d77a-44e6-484c-ac7a-62bc5d92b0ec\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"grpc\",\"security\":\"tls\",\"tlsSettings\":{\"serverName\":\"download.microsoft.com\",\"fingerprint\":\"chrome\",\"alpn\":[\"h2\"],\"allowInsecure\":true},\"grpcSettings\":{\"serviceName\":\"\",\"authority\":\"download.microsoft.com\",\"multiMode\":false,\"permit_without_stream\":true,\"health_check_timeout\":5,\"idle_timeout\":15},\"sockopt\":{\"tcpFastOpen\":true,\"tcpNoDelay\":true,\"tcpCongestionControl\":\"bbr\",\"tcpKeepAliveIdle\":15,\"tcpKeepAliveInterval\":5,\"tcpUserTimeout\":5000}},\"tag\":\"Alchemist\"},{\"protocol\":\"freedom\",\"settings\":{\"domainStrategy\":\"UseIP\"},\"tag\":\"direct\"},{\"protocol\":\"blackhole\",\"settings\":{\"response\":{\"type\":\"http\"}},\"tag\":\"block\"}],\"routing\":{\"domainStrategy\":\"AsIs\",\"domainMatcher\":\"mph\",\"rules\":[{\"type\":\"field\",\"network\":\"udp\",\"port\":\"443\",\"outboundTag\":\"block\"},{\"type\":\"field\",\"ip\":[\"geoip:private\"],\"outboundTag\":\"direct\"},{\"type\":\"field\",\"domain\":[\"geosite:private\"],\"outboundTag\":\"direct\"},{\"type\":\"field\",\"inboundTag\":[\"dns-module\"],\"outboundTag\":\"Alchemist\"},{\"type\":\"field\",\"outboundTag\":\"Alchemist\",\"port\":\"0-65535\"}]}}",
-      "emoji": "🚀",
-      "tag": "Dialog • Zoom Special",
-      "description": "Full client JSON configuration — copy and import into a compatible client"
-    },
-    {
-      "id": "dialog-fun-blaster",
-      "name": "Dialog Social – Fun Blaster 547 / 797",
-      "emoji": "💜",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://2617881d-ca21-4b8b-aaf8-fc6df9af26f1@moxievpn.dpdns.org:119/?encryption=none&flow=none&security=tls&fp=chrome&sni=whatsapp.net&type=tcp&headerType=none#%F0%9F%92%9ADialog-Fun-Blaster"
-    },
-    {
-      "id": "dialog-tiktok",
-      "name": "Dialog TikTok",
-      "emoji": "❤️",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://e00a1b2f-0c26-4a4e-abc6-9f62e42bd0f0@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=m.tiktok.net&type=tcp&headerType=none#%F0%9F%92%9ADialog%20tiktok"
-    },
-    {
-      "id": "airtel-tiktok",
-      "name": "Airtel TikTok",
-      "emoji": "🧡",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://e00a1b2f-0c26-4a4e-abc6-9f62e42bd0f0@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=m.tiktok.net&type=tcp&headerType=none#%F0%9F%92%9AAirtel%20tiktok"
-    },
-    {
-      "id": "hutch-social",
-      "name": "Hutch Social 169",
-      "emoji": "💛",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://e00a1b2f-0c26-4a4e-abc6-9f62e42bd0f0@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=t.me&type=tcp&headerType=none#%F0%9F%92%9A%20HUTCH%20SOCIAL"
-    },
-    {
-      "id": "dialog-zoom-router",
-      "name": "Dialog Zoom – Router",
-      "emoji": "💙",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://0436fc25-6d27-4047-81b5-69bd94f4cf78@moxievpn.dpdns.org:1749?alpn=h2%2Chttp%2F1.1&encryption=none&fp=chrome&security=tls&sni=download.microsoft.com%2F&type=tcp#d%20zoom-Dialog-Zoom-Router"
-    },
-    {
-      "id": "dialog-zoom-sim",
-      "name": "Dialog Zoom – SIM 224 / 724 (Speed Bypass)",
-      "emoji": "🚀",
-      "tag": "VLESS • Speed Bypass",
-      "description": "Tap COPY CONFIG to copy this profile",
-      "config": "vless://86b8d77a-44e6-484c-ac7a-62bc5d92b0ec@moxievpn.dpdns.org:1749/?encryption=none&flow=none&security=tls&fp=chrome&sni=download.microsoft.com&type=tcp&headerType=none#%F0%9F%92%9ADialog-Zoom-Sim"
-    },
-    {
-      "id": "slt-fiber-zoom",
-      "name": "SLT Fiber Zoom",
-      "emoji": "💚",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://3a94a675-c6eb-443c-b80a-91f4d82e5e19@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=zoom.us&type=tcp&headerType=none#SLT-FIBER-ZOOM"
-    },
-    {
-      "id": "slt-router-zoom",
-      "name": "SLT 4G Router – Zoom",
-      "emoji": "💚",
-      "tag": "VMess • Router",
-      "description": "Tap COPY CONFIG to copy this profile",
-      "config": "vmess://ew0KICAiYWRkIjogIjE0MS4xOTMuMjEzLjIwIiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgImhvc3QiOiAibW94aWV2cG4uZHBkbnMub3JnIiwNCiAgImlkIjogIjNmYmU2MGNjLTFlNTEtNGJmZi04MjdlLTAyZmRmMTU4MWVhMiIsDQogICJuZXQiOiAid3MiLA0KICAicGF0aCI6ICIvIiwNCiAgInBvcnQiOiAiODQ0MyIsDQogICJwcyI6ICLwn5KaU0xULTRHLVJPVVRFUi1aT09NIiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogIm1veGlldnBuLmRwZG5zLm9yZyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAidiI6ICIyIiwNCiAgImZwIjogImNocm9tZSINCn0="
-    },
-    {
-      "id": "airtel-zoom",
-      "name": "Airtel Zoom",
-      "emoji": "🧡",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://f820181a-6a4b-418c-a29d-b67d86f22ee2@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=m.zoom.us&type=tcp&headerType=none#%F0%9F%92%9AAIRTEL-ZOOM"
-    },
-    {
-      "id": "hutch-zoom",
-      "name": "Hutch Zoom",
-      "emoji": "💛",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://f0101575-30eb-4300-84cd-282533430ae5@support.zoom.us:8080/?encryption=none&flow=none&security=tls&fp=chrome&sni=moxievpn.dpdns.org&type=ws&host=moxievpn.dpdns.org&headerType=none&path=%2f#%F0%9F%92%9AHutch-ZOOM"
-    },
-    {
-      "id": "slt-netflix",
-      "name": "SLT Netflix",
-      "emoji": "❤️",
-      "tag": "VLESS • TLS",
-      "description": "Tap below to copy this configuration",
-      "config": "vless://0c88234d-cbb8-41b5-b43b-f43faca34482@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=www.netflix.com&type=tcp&headerType=none#%F0%9F%92%9ASLT-Netflix"
-    },
-    {
-      "id": "airtel-135-260",
-      "name": "Airtel 135 – 260",
-      "config": "vless://531f3dc7-7f01-4f71-9792-55eeb76f6357@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=m.youtube.com&type=tcp&headerType=none#%F0%9F%92%9AAirtel-yt-135-260",
-      "emoji": "🧡",
-      "tag": "VLESS • YouTube",
-      "description": "Tap COPY CONFIG to copy this profile"
-    }
+   
+[
+  {
+    "id": "dialog-zoom-router",
+    "name": "Dialog Zoom – Router",
+    "emoji": "💙",
+    "tag": "VLESS • TLS",
+    "description": "Tap below to copy this configuration",
+    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=aka.ms&type=tcp&headerType=none#Dialog%20Router%20Zoom"
+  },
+  {
+    "id": "mobitel-zoom",
+    "name": "Mobitel Zoom",
+    "emoji": "🚀",
+    "tag": "VLESS • Zoom",
+    "description": "Tap COPY CONFIG to copy this profile",
+    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@[2606:4700:3038::6815:eb38]:8443/?encryption=none&flow=none&security=tls&fp=chrome&sni=moxievpn.dpdns.org&alpn=http%2f1.1&type=ws&host=moxievpn.dpdns.org&headerType=none&path=%2f#Mobitel%20zoom%20All%20ip"
+  },
+  {
+    "id": "dialog-zoom-sim",
+    "name": "Dialog Zoom – SIM 224 / 724 (Speed Bypass)",
+    "emoji": "🚀",
+    "tag": "VLESS • Speed Bypass",
+    "description": "Tap COPY CONFIG to copy this profile",
+    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:1749/?encryption=none&flow=none&security=tls&fp=chrome&sni=download.microsoft.com&type=tcp&headerType=none#Dialog%20Zoom%20Sim"
+  }
+]
+
   ],
   "channels": {
     "telegram": "https://t.me/moxievpn",
