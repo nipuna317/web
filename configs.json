@@ -4,15 +4,7 @@
   "server": "Singapore AWS Premium Server",
   "packages": [
    
-[
-  {
-    "id": "dialog-zoom-router",
-    "name": "Dialog Zoom – Router",
-    "emoji": "💙",
-    "tag": "VLESS • TLS",
-    "description": "Tap below to copy this configuration",
-    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=aka.ms&type=tcp&headerType=none#Dialog%20Router%20Zoom"
-  },
+
   {
     "id": "mobitel-zoom",
     "name": "Mobitel Zoom",
@@ -21,6 +13,14 @@
     "description": "Tap COPY CONFIG to copy this profile",
     "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@[2606:4700:3038::6815:eb38]:8443/?encryption=none&flow=none&security=tls&fp=chrome&sni=moxievpn.dpdns.org&alpn=http%2f1.1&type=ws&host=moxievpn.dpdns.org&headerType=none&path=%2f#Mobitel%20zoom%20All%20ip"
   },
+      {
+    "id": "dialog-zoom-router",
+    "name": "Dialog Zoom – Router",
+    "emoji": "💙",
+    "tag": "VLESS • TLS",
+    "description": "Tap below to copy this configuration",
+    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=aka.ms&type=tcp&headerType=none#Dialog%20Router%20Zoom"
+  },
   {
     "id": "dialog-zoom-sim",
     "name": "Dialog Zoom – SIM 224 / 724 (Speed Bypass)",
@@ -28,8 +28,16 @@
     "tag": "VLESS • Speed Bypass",
     "description": "Tap COPY CONFIG to copy this profile",
     "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:1749/?encryption=none&flow=none&security=tls&fp=chrome&sni=download.microsoft.com&type=tcp&headerType=none#Dialog%20Zoom%20Sim"
+  },
+    {
+    "id": "dialog-Tiktok-sim",
+    "name": "💚Dialog && Airtel tiktok bypass",
+    "emoji": "🚀",
+    "tag": "VLESS • Speed Bypass",
+    "description": "Tap COPY CONFIG to copy this profile",
+    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=tiktokv.com&type=tcp&headerType=none#Dialog%20&&%20Airtel%20tiktok%20bypass"
   }
-]
+    
 
   ],
   "channels": {
