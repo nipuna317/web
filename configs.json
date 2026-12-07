@@ -36,7 +36,16 @@
     "tag": "VLESS • Speed Bypass",
     "description": "Tap COPY CONFIG to copy this profile",
     "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=tiktokv.com&type=tcp&headerType=none#Dialog%20&&%20Airtel%20tiktok%20bypass"
+  },
+        {
+    "id": "airtel-yt-260",
+    "name": "Airtel Yt 260 ❤️",
+    "emoji": "🚀",
+    "tag": "VLESS • Speed Bypass",
+    "description": "Tap COPY CONFIG to copy this profile",
+    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=tiktokv.com&type=tcp&headerType=none#Dialog%20&&%20Airtel%20tiktok%20bypass"
   }
+    
     
 
   ],
