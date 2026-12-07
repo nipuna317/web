@@ -43,7 +43,23 @@
     "emoji": "🚀",
     "tag": "VLESS • Speed Bypass",
     "description": "Tap COPY CONFIG to copy this profile",
-    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=tiktokv.com&type=tcp&headerType=none#Dialog%20&&%20Airtel%20tiktok%20bypass"
+    "config": "vless://13b5befc-64c0-4708-87e6-e9c4e74d56c7@moxievpn.dpdns.org:443/?encryption=none&flow=none&security=tls&fp=chrome&sni=youtube.com&type=tcp&headerType=none#Airtel%20Yt%20260"
+  },
+    {
+  "id": "dialog-148-498",
+  "name": "Dialog 148 & 498 💚",
+  "emoji": "🚀",
+  "tag": "VLESS • Speed Bypass",
+  "description": "Tap COPY CONFIG to copy this profile",
+  "config": "{\"log\":{\"loglevel\":\"warning\"},\"dns\":{\"servers\":[\"1.1.1.1\",\"8.8.8.8\"],\"queryStrategy\":\"UseIPv4\"},\"inbounds\":[{\"tag\":\"socks-in\",\"port\":10808,\"listen\":\"127.0.0.1\",\"protocol\":\"socks\",\"settings\":{\"udp\":true},\"sniffing\":{\"enabled\":true,\"destOverride\":[\"http\",\"tls\"]}},{\"tag\":\"http-in\",\"port\":10809,\"listen\":\"127.0.0.1\",\"protocol\":\"http\",\"settings\":{},\"sniffing\":{\"enabled\":true,\"destOverride\":[\"http\",\"tls\"]}}],\"outbounds\":[{\"tag\":\"HUSTLER\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"moxievpn.dpdns.org\",\"port\":2096,\"users\":[{\"id\":\"13b5befc-64c0-4708-87e6-e9c4e74d56c7\",\"encryption\":\"none\"}]}]},\"streamSettings\":{\"network\":\"ws\",\"security\":\"tls\",\"tlsSettings\":{\"serverName\":\"web.whatsapp.com\",\"allowInsecure\":true,\"fingerprint\":\"chrome\",\"alpn\":[\"http/1.1\"]},\"wsSettings\":{\"path\":\"/\",\"headers\":{\"Host\":\"moxievpn.dpdns.org\"}},\"sockopt\":{\"tcpFastOpen\":true,\"tcpNoDelay\":true,\"tcpKeepAliveIdle\":30,\"tcpKeepAliveInterval\":15}},\"mux\":{\"enabled\":false}},{\"tag\":\"direct\",\"protocol\":\"freedom\",\"settings\":{}},{\"tag\":\"blocked\",\"protocol\":\"blackhole\",\"settings\":{}}],\"routing\":{\"domainStrategy\":\"IPIfNonMatch\",\"rules\":[{\"type\":\"field\",\"ip\":[\"geoip:private\"],\"outboundTag\":\"direct\"},{\"type\":\"field\",\"domain\":[\"geosite:category-ads-all\"],\"outboundTag\":\"blocked\"},{\"type\":\"field\",\"protocol\":[\"bittorrent\"],\"outboundTag\":\"blocked\"}]}}"
+},
+           {
+    "id": "mobitel-1598",
+    "name": "Mobitel 1598 🍟",
+    "emoji": "🚀",
+    "tag": "VLESS • Speed Bypass",
+    "description": "Tap COPY CONFIG to copy this profile",
+    "config": "nm-vless://cs163LK4OKk1W7T6Ed0+lQcUz4JFhSPeMv0tDJqEraa1ot0Ht7kzmDiJ609WChYheRHXtJhI59zmbbP9/re5ST3rwbT048UMssJ7NlIyCZNyJRvnywWwhAvPygUdCyZJBufo8DJuJU2cJCMH39yqUXqyHHuNiRht3qh+AkFXn16lBtIwkyLMH2X7KDpo/iXDiuvNIgamMLY0/2OnTG8Fe14icA6S0ah52fQiULqeUpQ="
   }
     
     
